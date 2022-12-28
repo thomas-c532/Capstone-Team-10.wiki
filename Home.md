@@ -4,7 +4,13 @@ This is a little info sheet on how to get this set up, I'd like to try and strea
 
 So, at this point, I assume you have made a Github account. Next, you should download the Windows Github app, it shouldn't be too hard to find. 
 
-In the app, you should be able to create a file with an existing repository (this one) and then run Keil with it. What you will need to do is add a uvision project to the file you just made with the repository, because Github only copies the .c and .h files. I deleted my local files and replicated this, so it *should work. It shouldn't matter where you store it locally, as long as the internal files are kept in the proper order.  The advantages of this are we can quickly share code adjustments without having to redownload files and such. It'll also give us a good backlog for project presentation.
+In the app, you should be able to create a file with an existing repository (this one) and then run Keil with it. What you will need to do is add a uvision project to the file you just made with the repository, because Github only copies the .c and .h files. PLEASE, whenever you create the project, put it in the folder that **does not ** have the github staging files in it. Otherwise, the github will flood with 20 settings .txt files from the project being made. This is an example of how mine looks.
+
+![Capture](https://user-images.githubusercontent.com/121457850/209775872-6ac78afa-0a6b-4db7-bc4c-4d8410c37dfc.PNG)
+
+I deleted my local files and replicated this, so it *should work. 
+
+It shouldn't matter where you store it locally, as long as the internal files are kept in the proper order.  The advantages of this are we can quickly share code adjustments without having to redownload files and such. It'll also give us a good backlog for project presentation.
 
 A couple of things that will have to be done whenever you are coding. Your local files will update by going to the [Repository] tab in the app and clicking on pull. Typically, do it from the main, but do it from testing if needed. Then, code in Keil as normal. Whenever you are finished, push the files to whatever branch is best fitting
 
