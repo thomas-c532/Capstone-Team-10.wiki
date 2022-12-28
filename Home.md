@@ -12,6 +12,6 @@ I deleted my local files and replicated this, so it *should work.
 
 It shouldn't matter where you store it locally, as long as the internal files are kept in the proper order.  The advantages of this are we can quickly share code adjustments without having to redownload files and such. It'll also give us a good backlog for project presentation.
 
-A couple of things that will have to be done whenever you are coding. Your local files will update by going to the [Repository] tab in the app and clicking on pull. Typically, do it from the main, but do it from testing if needed. Then, code in Keil as normal. Whenever you are finished, push the files to whatever branch is best fitting
+A couple of things that will have to be done whenever you are coding. Your local files will update by clicking on the Fetch origin button (unless you don't want to sync with what's online. Then, code as normal, and submit your changes by committing to whatever branch you have selected. If you are making some big changes/changes we have't talked about, prefer if you submit it to testing (or whatever branch you want to create, as long as it isn't main) and then we can discuss it online or in person before we submit the changes to main.
 
 https://docs.github.com/en/desktop/contributing-and-collaborating-using-github-desktop/keeping-your-local-repository-in-sync-with-github/syncing-your-branch
